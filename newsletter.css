@@ -1,0 +1,42 @@
+.df-newsletter {
+  box-sizing: border-box;
+  width: 100%;
+  padding: clamp(44px, 7vw, 88px) 16px;
+  background: #f4f7fa;
+  color: #1b2838;
+  text-align: center;
+  scroll-margin-top: 72px;
+}
+.df-newsletter .df-newsletter-label {
+  margin: 0 auto 12px;
+  color: #864031;
+  font: 600 12px/1.5 system-ui, sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.df-newsletter h2 {
+  margin: 0 auto;
+  font: 500 clamp(32px, 5vw, 54px)/1.1 Newsreader, Georgia, serif;
+}
+.df-newsletter .df-newsletter-intro {
+  max-width: 44ch;
+  margin: 12px auto 20px;
+  font: 17px/1.5 Georgia, serif;
+}
+.df-newsletter iframe {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: 160px;
+  margin: 0 auto;
+  border: 0;
+  background: white;
+}
+.df-newsletter .df-newsletter-link {
+  display: inline-block;
+  padding: 14px 4px;
+  color: #374d61;
+  font: 14px/1.4 system-ui, sans-serif;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
